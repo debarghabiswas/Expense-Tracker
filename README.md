@@ -2,6 +2,8 @@
 
 A simple, responsive expense tracker for recording everyday spending. Add expenses, organize them by category, and keep an eye on your totals in a clean dark-mode interface.
 
+**Live project:** [https://pennywise-expensetracker.netlify.app/](https://pennywise-expensetracker.netlify.app/)
+
 ## Features
 
 - Add, edit, and delete income and expense transactions
